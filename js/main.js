@@ -4,41 +4,16 @@
   btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
   document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')})});
   document.getElementById('yr').textContent=new Date().getFullYear();
-
-  // Hero: code -> result
-  var src=[
-    ['k','const '],['','sitio = '],['f','crearSitio'],['','({\n'],
-    ['','  diseño: '],['s','"100% responsive"'],['',',\n'],
-    ['','  dispositivos: ['],['s','"celular"'],['',', '],['s','"tablet"'],['',', '],['s','"laptop"'],['','],\n'],
-    ['','  unaVezPorTodas: '],['p','true'],['',',\n'],['','});\n\n'],
-    ['','sitio.'],['f','publicar'],['','(); '],['c','// listo']
-  ];
-  var code=document.getElementById('code'), ed=document.getElementById('editor'),
-      tC=document.getElementById('tabCode'), tP=document.getElementById('tabPrev'), popTimer;
-  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-  function render(n){var h='',left=n;for(var i=0;i<src.length&&left>0;i++){var t=src[i][1].slice(0,left);left-=t.length;h+=src[i][0]?'<span class="'+src[i][0]+'">'+esc(t)+'</span>':esc(t)}return h}
-  var total=src.reduce(function(a,s){return a+s[1].length},0), timer;
-  function show(v){
-    ed.dataset.view=v; tC.setAttribute('aria-selected',v==='code'); tP.setAttribute('aria-selected',v==='preview');
-    clearTimeout(popTimer); ed.classList.remove('pop');
-    if(v==='preview'){ popTimer=setTimeout(function(){ ed.classList.add('pop') },20) }
-  }
-  tC.onclick=function(){clearTimeout(timer);code.innerHTML=render(total)+'<span class="caret"></span>';show('code')};
-  tP.onclick=function(){clearTimeout(timer);code.innerHTML=render(total);show('preview')};
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches){code.innerHTML=render(total);return}
-  var n=0;(function type(){n+=2;code.innerHTML=render(n)+'<span class="caret"></span>';if(n<total){timer=setTimeout(type,26)}else{timer=setTimeout(function(){show('preview')},900)}})();
 })();
 
-// Franja "Imagina · Crea · Conecta": animar los íconos una sola vez al entrar en vista
+// Revelado sutil al hacer scroll (encabezados y tarjetas)
 (function(){
-  var band=document.querySelector('.band');
-  if(!band || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var els=document.querySelectorAll('.reveal');
+  if(!els.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if(e.isIntersecting){ band.classList.add('in-view'); io.disconnect() }
-    });
-  },{threshold:.5});
-  io.observe(band);
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target) } });
+  },{threshold:.12});
+  els.forEach(function(el){ io.observe(el) });
 })();
 
 // Analítica: no-op seguro si no hay GA4 configurado (ver bloque comentado en el <head>)
@@ -50,47 +25,247 @@ document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
   });
 });
 
+// Proyectos: pestañas Hilos Nata / SIGAP / HEBRA (comparte estado con las tarjetas del hero)
+(function(){
+  var tabs=document.getElementById('projTabs');
+  if(!tabs) return;
+  var urls={ hilos:'hilosnata.com', sigap:'sigap.com.co', hebra:'hebrasoft.com' };
+  var urlLabel=document.getElementById('projUrlLabel');
+
+  function select(id){
+    tabs.querySelectorAll('.proj-tab').forEach(function(b){
+      var on=b.dataset.project===id; b.classList.toggle('active',on); b.setAttribute('aria-selected',on);
+    });
+    document.querySelectorAll('.proj-panel').forEach(function(p){ p.classList.toggle('active', p.dataset.project===id) });
+    document.querySelectorAll('.proj-panel-content').forEach(function(p){ p.classList.toggle('active', p.dataset.project===id) });
+    if(urlLabel && urls[id]) urlLabel.textContent=urls[id];
+  }
+  tabs.querySelectorAll('.proj-tab').forEach(function(b){ b.addEventListener('click', function(){ select(b.dataset.project) }) });
+  document.querySelectorAll('.hero-proj-card').forEach(function(a){
+    a.addEventListener('click', function(){ if(a.dataset.project) select(a.dataset.project) });
+  });
+})();
+
+// Mini maqueta "Páginas web": agregar productos de "Favoritos de la casa"
+(function(){
+  document.querySelectorAll('.mock-product-list .mock-add-pill').forEach(function(b){
+    b.addEventListener('click', function(){
+      var on=b.classList.toggle('on'), lbl=b.querySelector('.lbl'), svg=b.querySelector('svg');
+      if(on){ lbl.textContent='Agregado'; svg.innerHTML='<use href="#i-check"/>' }
+      else { lbl.textContent='Agregar'; svg.innerHTML='<path d="M12 5v14M5 12h14"/>' }
+    });
+  });
+})();
+
+// Mini maqueta "Tiendas en línea": carrito y método de pago
+(function(){
+  var itemsWrap=document.getElementById('mockStoreItems'), payRow=document.getElementById('mockPayRow');
+  if(!itemsWrap || !payRow) return;
+  var cartCount=document.getElementById('mockCartCount'), payTotal=document.getElementById('mockPayTotal'),
+      payDetail=document.getElementById('mockPayDetail'), payName=document.getElementById('mockPayName');
+  var fmt=function(n){ return '$'+Math.round(n).toLocaleString('es-CO') };
+
+  function recompute(){
+    var count=0, total=0;
+    itemsWrap.querySelectorAll('.mock-store-row').forEach(function(row){
+      var btn=row.querySelector('.mock-add-dark'), qty=parseInt(btn.dataset.qty,10)||0, price=parseInt(row.dataset.price,10)||0;
+      count+=qty; total+=qty*price;
+    });
+    if(cartCount) cartCount.textContent=count;
+    if(payTotal) payTotal.textContent=fmt(total);
+  }
+
+  itemsWrap.querySelectorAll('.mock-add-dark').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qty=(parseInt(btn.dataset.qty,10)||0)+1;
+      btn.dataset.qty=qty;
+      btn.querySelector('.lbl').textContent='Agregar · '+qty;
+      recompute();
+    });
+  });
+
+  payRow.querySelectorAll('.mock-pay-opt').forEach(function(b){
+    b.addEventListener('click', function(){
+      payRow.querySelectorAll('.mock-pay-opt').forEach(function(o){ o.classList.remove('active') });
+      b.classList.add('active');
+      if(payDetail) payDetail.textContent=b.dataset.detail;
+      if(payName) payName.textContent=b.dataset.pay;
+    });
+  });
+
+  recompute();
+})();
+
+// Mini maqueta "Aplicaciones móviles": pestañas inferiores + reserva de Salón Aura
+(function(){
+  var body=document.getElementById('mockPhoneBody');
+  if(!body) return;
+  var slots=['3:00 p. m.','4:30 p. m.','6:00 p. m.'];
+  var state={ slot:'4:30 p. m.', confirmed:false };
+
+  function renderInicio(){
+    return '<p class="mock-eyebrow">Próxima reserva</p>'+
+      '<div class="mock-appt">'+
+        '<p class="mock-appt-row"><b>Corte y cepillado</b><span class="mock-pill-sm">Confirmada</span></p>'+
+        '<p class="mock-appt-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>Hoy · '+state.slot+' · con Laura</p>'+
+        '<p class="mock-appt-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/></svg>Salón Aura, Cra. 13 # 85-20</p>'+
+        '<p class="mock-eyebrow mock-eyebrow-sm">Cambiar horario</p>'+
+        '<div class="mock-slots" id="mockSlots">'+
+          slots.map(function(s){ return '<button type="button" data-slot="'+s+'" class="'+(s===state.slot?'active':'')+'">'+s+'</button>' }).join('')+
+        '</div>'+
+        '<div class="mock-appt-actions">'+
+          '<button type="button" class="mock-confirm'+(state.confirmed?' on':'')+'" id="mockConfirm"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg><span>'+(state.confirmed?'Asistencia lista':'Confirmar asistencia')+'</span></button>'+
+          '<button type="button" class="mock-reprogram" id="mockReprogram">Reprogramar</button>'+
+        '</div>'+
+      '</div>'+
+      '<p class="mock-points">Tienes 240 puntos <b>Canjear</b></p>';
+  }
+
+  var views={
+    citas:'<p class="mock-eyebrow">Tus citas</p><div class="mock-appt"><p class="mock-appt-row"><b>Corte y cepillado</b><span class="mock-pill-sm">Confirmada</span></p><p>Hoy · 4:30&nbsp;p.&nbsp;m.</p></div><div class="mock-appt" style="margin-top:6px"><p class="mock-appt-row"><b>Manicure semipermanente</b><span class="mock-pill-sm" style="background:#FBF0DC;color:#9A6B2F">Pendiente</span></p><p>Sáb. 18 · 10:00&nbsp;a.&nbsp;m.</p></div>',
+    pedidos:'<p class="mock-eyebrow">Pedido #2314</p><div class="mock-appt"><p class="mock-appt-row"><b>En camino</b><span style="font-size:.6rem;color:var(--muted);font-weight:700">$64.000</span></p><div class="mock-progress" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div><p>Llega hoy entre 5:00 y 6:00&nbsp;p.&nbsp;m.</p></div>',
+    perfil:'<p class="mock-eyebrow">Tu perfil</p><div class="mock-appt mock-profile-row"><span class="mock-avatar">CR</span><span><b>Camila Rojas</b><span class="sub">Cliente desde 2024 · 240 puntos</span></span></div>'
+  };
+
+  function wireInicio(){
+    body.querySelectorAll('#mockSlots button').forEach(function(b){
+      b.addEventListener('click', function(){ state.slot=b.dataset.slot; render('inicio') });
+    });
+    var confirmBtn=document.getElementById('mockConfirm');
+    if(confirmBtn) confirmBtn.addEventListener('click', function(){ state.confirmed=!state.confirmed; render('inicio') });
+    var reprogram=document.getElementById('mockReprogram');
+    if(reprogram) reprogram.addEventListener('click', function(){ selectTab('citas') });
+  }
+
+  function render(tab){
+    body.innerHTML = tab==='inicio' ? renderInicio() : views[tab];
+    if(tab==='inicio') wireInicio();
+  }
+
+  function selectTab(tab){
+    document.querySelectorAll('.mock-tabbar button').forEach(function(x){ x.classList.toggle('active', x.dataset.tab===tab) });
+    render(tab);
+  }
+
+  document.querySelectorAll('.mock-tabbar button').forEach(function(b){
+    b.addEventListener('click', function(){ selectTab(b.dataset.tab) });
+  });
+
+  wireInicio();
+})();
+
+// Mini maqueta "Software a la medida": cambiar de sección
+(function(){
+  var side=document.getElementById('mockDashSide'), label=document.getElementById('mockDashLabel');
+  if(!side) return;
+  side.querySelectorAll('span[data-section]').forEach(function(s){
+    s.addEventListener('click', function(){
+      side.querySelectorAll('span[data-section]').forEach(function(x){ x.classList.remove('active') });
+      s.classList.add('active');
+      if(label) label.textContent=s.dataset.section;
+    });
+  });
+})();
+
+// Mini maqueta "Automatización": repetir el flujo paso a paso
+(function(){
+  var flow=document.getElementById('mockFlow'), replay=document.getElementById('mockReplay'), label=document.getElementById('mockReplayLabel');
+  if(!flow || !replay) return;
+  var steps=flow.querySelectorAll('.mock-step'), timer, running=false;
+  function play(){
+    if(running) return;
+    running=true; replay.classList.add('spin'); label.textContent='Ejecutando el flujo…';
+    steps.forEach(function(s){ s.classList.remove('on') });
+    var i=0;
+    (function next(){
+      if(i<steps.length){ steps[i].classList.add('on'); i++; timer=setTimeout(next,650) }
+      else { running=false; replay.classList.remove('spin'); label.textContent='Repetir el flujo' }
+    })();
+  }
+  replay.addEventListener('click', play);
+})();
+
 // Formulario -> WhatsApp o correo
 (function(){
   var form=document.getElementById('form'), err=document.getElementById('fErr'), ok=document.getElementById('fOk'),
-      btnMail=document.getElementById('fSendMail'), btnWa=document.getElementById('fSendWa');
+      btnMail=document.getElementById('fSendMail'), btnMailLabel=btnMail.querySelector('.btn-label'),
+      pills=document.getElementById('fServicioPills'), servicioInput=document.getElementById('fServicio'),
+      nombreInput=document.getElementById('fNombre'), msg=document.getElementById('fMsg'),
+      msgCount=document.getElementById('fMsgCount'), preview=document.getElementById('fPreviewText');
 
   function campos(){
     return {
-      n: document.getElementById('fNombre').value.trim(),
+      n: nombreInput.value.trim(),
       c: document.getElementById('fCorreo').value.trim(),
-      s: document.getElementById('fServicio').value,
-      m: document.getElementById('fMsg').value.trim()
+      s: servicioInput.value,
+      m: msg.value.trim()
     };
   }
+
+  function mensaje(f){
+    return 'Hola Jormelia Soft, soy '+(f.n||'…')+'. Me interesa: '+f.s+'.'+(f.m?' '+f.m:'');
+  }
+
+  function updatePreview(){ preview.textContent = mensaje(campos()); }
+
+  pills.addEventListener('click', function(e){
+    var btn = e.target.closest('.pill');
+    if(!btn) return;
+    pills.querySelectorAll('.pill').forEach(function(p){ p.classList.remove('active'); p.setAttribute('aria-pressed','false') });
+    btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
+    servicioInput.value = btn.dataset.value;
+    updatePreview();
+  });
+
+  msg.addEventListener('input', function(){
+    msgCount.textContent = msg.value.length+'/600';
+    msg.removeAttribute('aria-invalid');
+    updatePreview();
+  });
+  nombreInput.addEventListener('input', function(){
+    nombreInput.removeAttribute('aria-invalid');
+    updatePreview();
+  });
+
+  updatePreview();
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
     var f = campos();
-    if(!f.n){ err.textContent='Escribe tu nombre para saber cómo llamarte.'; ok.textContent=''; document.getElementById('fNombre').focus(); return }
-    err.textContent=''; ok.textContent='';
+    if(!f.n){ err.textContent='Escribe tu nombre para saber cómo llamarte.'; ok.textContent=''; nombreInput.setAttribute('aria-invalid','true'); nombreInput.focus(); return }
+    err.textContent=''; ok.textContent=''; nombreInput.removeAttribute('aria-invalid');
     trackEvent('whatsapp_click', {location:'form'});
-    var txt='Hola Jormelia Soft, soy '+f.n+'. Me interesa: '+f.s+'.'+(f.m?' '+f.m:'');
-    window.open('https://wa.me/573005772967?text='+encodeURIComponent(txt),'_blank','noopener');
+    window.open('https://wa.me/573005772967?text='+encodeURIComponent(mensaje(f)),'_blank','noopener');
   });
 
   btnMail.addEventListener('click', function(){
     var f = campos();
-    if(!f.n || !f.m){ err.textContent='Escribe tu nombre y cuéntanos qué necesitas para poder escribirte.'; ok.textContent=''; return }
-    err.textContent=''; ok.textContent='';
-    btnMail.disabled = true; btnMail.textContent = 'Enviando…';
+    if(!f.n || !f.m){
+      err.textContent='Escribe tu nombre y cuéntanos qué necesitas para poder escribirte.'; ok.textContent='';
+      if(!f.n){ nombreInput.setAttribute('aria-invalid','true'); nombreInput.focus() }
+      else { msg.setAttribute('aria-invalid','true'); msg.focus() }
+      return;
+    }
+    err.textContent=''; ok.textContent=''; nombreInput.removeAttribute('aria-invalid'); msg.removeAttribute('aria-invalid');
+    btnMail.disabled = true; btnMailLabel.textContent = 'Enviando…';
     fetch('/api/contact', {
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body: JSON.stringify({ nombre:f.n, correo:f.c, servicio:f.s, mensaje:f.m })
     }).then(function(r){ return r.json().then(function(data){ return {status:r.status, data:data} }) })
       .then(function(res){
-        btnMail.disabled = false; btnMail.textContent = 'Enviar por correo';
-        if(res.data && res.data.ok){ ok.textContent='¡Listo! Te responderemos pronto a tu correo.'; form.reset() }
+        btnMail.disabled = false; btnMailLabel.textContent = 'Enviar por correo';
+        if(res.data && res.data.ok){
+          ok.textContent='¡Listo! Te responderemos pronto a tu correo.';
+          form.reset();
+          pills.querySelectorAll('.pill').forEach(function(p,i){ var on=i===0; p.classList.toggle('active',on); p.setAttribute('aria-pressed', on?'true':'false') });
+          msgCount.textContent = '0/600';
+          updatePreview();
+        }
         else { err.textContent = (res.data && res.data.error) || 'No pudimos enviar el mensaje. Intenta por WhatsApp.' }
       })
       .catch(function(){
-        btnMail.disabled = false; btnMail.textContent = 'Enviar por correo';
+        btnMail.disabled = false; btnMailLabel.textContent = 'Enviar por correo';
         err.textContent = 'No pudimos enviar el mensaje. Intenta por WhatsApp.';
       });
   });

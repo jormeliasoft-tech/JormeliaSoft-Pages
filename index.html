@@ -6,7 +6,7 @@
 <title>Jormelia Soft · Desarrollo de software, páginas web y apps</title>
 <meta name="description" content="Jormelia Soft diseña y desarrolla páginas web, tiendas en línea, aplicaciones y software a medida con estándares profesionales, para negocios en Colombia y el resto de Latinoamérica.">
 <link rel="canonical" href="https://jormeliasoft.com/">
-<meta name="theme-color" content="#020C30">
+<meta name="theme-color" content="#0A1430">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Jormelia Soft">
@@ -22,9 +22,9 @@
 <meta name="twitter:description" content="Diseñamos y desarrollamos páginas web, tiendas en línea, aplicaciones y software a medida con estándares profesionales, para negocios en Colombia y Latinoamérica.">
 <meta name="twitter:image" content="https://jormeliasoft.com/assets/img/og-image.png">
 
-<link rel="preload" href="assets/fonts/outfit-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/figtree-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css?v=17">
+<link rel="preload" href="assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css?v=23">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/img/icons/favicon-16x16.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32x32.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png?v=2">
@@ -72,7 +72,12 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-1.13.07-1.83-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.57-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.58 1.97 1.09.97 2 1.27 2.29 1.41.29.14.46.12.63-.07.17-.2.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.13.07.71-.17 1.39Z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 11v-2a6 6 0 0 1 12 0v2M5 11h14v9H5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m4 7 8 6 8-6"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -84,9 +89,9 @@
     <nav aria-label="Principal">
       <ul id="menu">
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#proceso">Cómo trabajamos</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#por-que">Por qué nosotros</a></li>
-        <li><a href="#portafolio">Portafolio</a></li>
         <li><a href="#preguntas">Preguntas</a></li>
         <li class="menu-cta-item"><a href="#cotizador" class="menu-cta">Cotizar proyecto</a></li>
       </ul>
@@ -100,191 +105,273 @@
 
 <main id="inicio">
   <section class="hero">
-    <div class="wrap">
-      <div>
-        <h1>Convertimos tu idea en software que trabaja por tu negocio.</h1>
-        <p class="lead">Diseñamos y desarrollamos páginas web, tiendas en línea, aplicaciones y sistemas a medida, pensados para que funcionen desde el primer día. Te acompañamos de principio a fin.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#contacto">Cuéntanos tu idea</a>
-          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
-        </div>
-        <p class="note"><span class="dot-live"></span>Agenda abierta para nuevos proyectos. Respondemos por WhatsApp el mismo día.</p>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-wrap">
+      <h1 class="rise">Convertimos tu idea en <span class="serif-i grad-text">software</span> que trabaja por tu negocio.</h1>
+      <p class="lead rise rise-1">Páginas web, tiendas en línea, aplicaciones y sistemas a medida, pensados para que funcionen desde el primer día. Te acompañamos de principio a fin.</p>
+      <div class="actions rise rise-2">
+        <a class="btn btn-primary" href="#cotizador">Cotizar mi proyecto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#proyectos">Ver proyectos</a>
       </div>
+      <p class="note rise rise-2"><span class="dot-live"></span>Agenda abierta para nuevos proyectos. Respondemos por WhatsApp el mismo día.</p>
 
-      <div class="stage" aria-label="Ejemplo: de código a producto">
-        <div class="blob" aria-hidden="true"></div>
-        <div class="editor" id="editor" data-view="code">
-          <div class="editor-bar">
-            <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
-            <div class="tabs" role="tablist" aria-label="Vista del ejemplo">
-              <button role="tab" id="tabCode" aria-selected="true">Código</button>
-              <button role="tab" id="tabPrev" aria-selected="false">Resultado</button>
-            </div>
-          </div>
-          <div class="pane source"><pre class="code" id="code" aria-label="Código de ejemplo"></pre></div>
-          <div class="pane preview">
-            <div class="scene-frame">
-            <div class="scene" role="img" aria-label="El mismo sitio funcionando en tablet, laptop y celular">
-              <div class="tablet" aria-hidden="true">
-                <div class="tablet-body">
-                  <div class="tablet-screen">
-                    <div class="t-nav"><span class="t-logo"></span><span class="t-line" style="width:30px"></span></div>
-                    <div class="t-hero">Convierte visitas en clientes.</div>
-                    <div class="t-sub"></div>
-                    <span class="t-btn"></span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="laptop" aria-hidden="true">
-                <div class="laptop-shell">
-                  <div class="laptop-cam"></div>
-                  <div class="browser">
-                    <div class="browser-bar">
-                      <span class="b-dot"></span><span class="b-dot"></span><span class="b-dot"></span>
-                      <div class="b-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>tunegocio.com</div>
-                    </div>
-                    <div class="l-screen">
-                      <div class="l-nav">
-                        <span class="l-logo"></span><span class="l-brand">TuNegocio</span>
-                        <div class="l-links"><span></span><span></span><span></span></div>
-                        <span class="l-cta">Cotizar</span>
-                      </div>
-                      <div class="l-hero">
-                        <div class="l-hero-text">
-                          <span class="l-eyebrow"><i></i>Disponible ahora</span>
-                          <div class="l-h1">Convierte visitas<br>en clientes.</div>
-                          <div class="l-sub w1"></div>
-                          <div class="l-sub w2"></div>
-                          <div class="l-btns"><span class="l-btn-a">Empezar</span><span class="l-btn-b">Ver más</span></div>
-                        </div>
-                        <div class="l-visual">
-                          <div class="l-card c1"><div class="stat">+40%</div><div class="lab">Conversión</div></div>
-                          <div class="l-card c2"><div class="dot"></div></div>
-                        </div>
-                      </div>
-                      <div class="l-peek"><div class="card"></div><div class="card"></div><div class="card"></div></div>
-                    </div>
-                  </div>
-                  <div class="laptop-base"></div>
-                </div>
-              </div>
-
-              <div class="m-phone" aria-hidden="true">
-                <div class="phone-shell">
-                  <div class="phone-notch"></div>
-                  <div class="p-screen">
-                    <div class="p-status"><span>9:41</span><span>100%</span></div>
-                    <div class="p-nav">
-                      <span class="p-logo"></span>
-                      <div class="p-burger"><i></i><i></i><i></i></div>
-                    </div>
-                    <div class="p-body">
-                      <span class="p-eyebrow">Disponible ahora</span>
-                      <div class="p-h1">Convierte visitas en clientes.</div>
-                      <div class="p-sub w1"></div>
-                      <div class="p-sub w2"></div>
-                      <div class="p-btn">Empezar</div>
-                      <div class="p-cardrow"><div class="p-mini"></div><div class="p-mini"></div></div>
-                    </div>
-                    <div class="home-ind"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            </div>
-          </div>
-          <div class="ok"><svg width="14" height="14"><use href="#i-check"/></svg>Publicado</div>
-        </div>
+      <div class="hero-projects rise rise-3">
+        <a class="hero-proj-card" href="#proyectos" data-project="hilos">
+          <span class="hero-proj-top">
+            <span class="hero-proj-tag" style="background:var(--tint)">Tienda en línea</span>
+            <svg viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg>
+          </span>
+          <span class="hero-proj-name">Hilos Nata</span>
+          <span class="hero-proj-desc">Una tienda de crochet, simple de recorrer.</span>
+        </a>
+        <a class="hero-proj-card" href="#proyectos" data-project="sigap">
+          <span class="hero-proj-top">
+            <span class="hero-proj-tag" style="background:color-mix(in srgb, var(--azure) 20%, var(--surface))">Analítica pastoral</span>
+            <svg viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg>
+          </span>
+          <span class="hero-proj-name">SIGAP</span>
+          <span class="hero-proj-desc">Datos pastorales claros, en cada nivel.</span>
+        </a>
+        <a class="hero-proj-card" href="#proyectos" data-project="hebra">
+          <span class="hero-proj-top">
+            <span class="hero-proj-tag" style="background:color-mix(in srgb, var(--violet) 16%, var(--surface))">Costeo para artesanas</span>
+            <svg viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg>
+          </span>
+          <span class="hero-proj-name">HEBRA</span>
+          <span class="hero-proj-desc">El costo real de cada pieza, sin adivinar.</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <div class="band">
-    <div class="wrap">
-      <div class="band-words" id="bandWords">
-        <span class="bw-item">
-          <span class="bw-stack">
-            <span class="bw-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.3C10.6 2.9 8.3 3 7.3 4.6 5.6 4.9 4.4 6.4 4.6 8.1 3.3 8.8 2.7 10.4 3.4 11.7 2.9 13.1 3.5 14.6 4.8 15.3 4.6 17 5.8 18.5 7.5 18.7 7.9 20.3 9.3 21.4 11 21.2 11.4 21.5 12.6 21.5 13 21.2 14.7 21.4 16.1 20.3 16.5 18.7 18.2 18.5 19.4 17 19.2 15.3 20.5 14.6 21.1 13.1 20.6 11.7 21.3 10.4 20.7 8.8 19.4 8.1 19.6 6.4 18.4 4.9 16.7 4.6 15.7 3 13.4 2.9 12 4.3Z"/><path d="M12 5v15.5"/><path d="M9 8c-1 .5-1.3 1.5-.8 2.3M15 8c1 .5 1.3 1.5.8 2.3"/><path d="M8 13c-.7.8-.5 1.8.5 2.2M16 13c.7.8.5 1.8-.5 2.2"/></svg></span>
-            <span class="bw-text">Imagina</span>
-          </span>
-        </span>
-        <span class="bw-item">
-          <span class="bw-stack">
-            <span class="bw-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5Z"/><path d="M4 7.5 12 12 20 7.5"/><path d="M12 12 12 21"/><path d="M8 5.25 16 9.75"/><path d="M16 9.75 16 18.75"/><path d="M8 9.75 8 18.75"/></svg></span>
-            <span class="bw-text">Crea</span>
-          </span>
-        </span>
-        <span class="bw-item">
-          <span class="bw-stack">
-            <span class="bw-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g class="chain-l"><path d="M13.7 10.3a3.3 3.3 0 0 0-4.7 0l-2.8 2.8a3.3 3.3 0 0 0 4.7 4.7l1.4-1.4"/></g><g class="chain-r"><path d="M10.3 13.7a3.3 3.3 0 0 0 4.7 0l2.8-2.8a3.3 3.3 0 0 0-4.7-4.7l-1.4 1.4"/></g></svg></span>
-            <span class="bw-text">Conecta</span>
-          </span>
-        </span>
-      </div>
-      <p>Nuestra forma de trabajar cabe en tres palabras. Abajo te contamos qué significa cada una.</p>
-    </div>
-  </div>
-
   <section class="block" id="servicios">
     <div class="wrap">
-      <div class="head">
-        <h2>Lo que podemos construir contigo</h2>
-        <p>Cada proyecto empieza por entender tu negocio. Luego elegimos la herramienta correcta, no la más costosa.</p>
+      <div class="head reveal">
+        <h2>Lo que <span class="serif-i grad-text">construimos</span> para ti</h2>
+        <p>Una idea por servicio. Sin paquetes confusos.</p>
       </div>
+
       <div class="services">
-        <article class="svc feature photo">
-          <div class="svc-illus" style="background-image:url('assets/img/illustrations/webdesign.webp')" aria-hidden="true"></div>
-          <div class="svc-body">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8.5h18M8 21h8M12 18v3"/></svg></div>
-            <h3>Páginas web que venden por ti</h3>
-            <p>Sitios corporativos y landing pages rápidos, bonitos en el celular y listos para aparecer en Google. Tu cliente entiende qué haces y te escribe en un clic.</p>
-            <ul class="tags"><li>Diseño a medida</li><li>SEO básico</li><li>Dominio y hosting</li><li>Botón de WhatsApp</li></ul>
+        <!-- Páginas web -->
+        <article class="svc svc-tint-a reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8.5h18M8 21h8M12 18v3"/></svg></div>
+          <h3>Páginas web que venden por ti</h3>
+          <p>Sitios corporativos y landing pages rápidos, bonitos en el celular y listos para aparecer en Google.</p>
+
+          <div class="mock">
+            <div class="mock-bar"><span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="mock-url"><svg viewBox="0 0 24 24"><use href="#i-lock"/></svg>laespiga.co</span></div>
+            <div class="mock-web-top">
+              <span class="mock-web-brand"><span class="mock-loaf"><svg viewBox="0 0 80 56" aria-hidden="true"><path d="M8 44c-3-16 8-30 32-30s35 14 32 30c-.6 3-3 5-6 5H14c-3 0-5.4-2-6-5Z" fill="#D9A45B"/></svg></span>La Espiga</span>
+              <span class="mock-cta-pill">Pedir ahora</span>
+            </div>
+            <div class="mock-web-photo">
+              <img src="assets/img/mock/bakery.webp" alt="" loading="lazy" decoding="async">
+              <div class="mock-web-content">
+                <span class="mock-stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z"/></svg> 4,9 <span>· 328 reseñas</span></span>
+                <h4>Pan recién horneado, en tu puerta.</h4>
+                <p>Pide antes de las 8:00&nbsp;a.&nbsp;m. y desayuna pan de masa madre hecho hoy.</p>
+                <div class="mock-web-cta-row">
+                  <span class="mock-btn-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4 8.4 8.4 0 0 1-4-1L3 20l1.2-5.4a8.4 8.4 0 1 1 16.8-3.1Z"/></svg>Pedir por WhatsApp</span>
+                  <span class="mock-btn-white">Ver el menú</span>
+                </div>
+              </div>
+            </div>
+            <div class="mock-product-list">
+              <p class="mock-product-list-head"><span>Favoritos de la casa</span><span class="k">Ver todo</span></p>
+              <div class="mock-product-row2" data-price="12000">
+                <span><span class="name">Pan de masa madre</span><span class="detail">Horneado hoy, 6:00&nbsp;a.&nbsp;m.</span></span>
+                <span class="right"><span class="price">$12.000</span><button class="mock-add-pill" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar</span></button></span>
+              </div>
+              <div class="mock-product-row2" data-price="8500">
+                <span><span class="name">Croissant de almendras</span><span class="detail">Recién salido del horno</span></span>
+                <span class="right"><span class="price">$8.500</span><button class="mock-add-pill" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar</span></button></span>
+              </div>
+              <div class="mock-product-row2" data-price="38000">
+                <span><span class="name">Torta de zanahoria</span><span class="detail">Para 8 porciones</span></span>
+                <span class="right"><span class="price">$38.000</span><button class="mock-add-pill" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar</span></button></span>
+              </div>
+            </div>
           </div>
+          <ul class="tags"><li>Diseño a medida</li><li>SEO básico</li><li>Botón de WhatsApp</li></ul>
         </article>
-        <article class="svc wide photo">
-          <div class="svc-body">
-            <div class="ico ico-cobalt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V6.5a4.5 4.5 0 0 1 9 0V8"/><rect x="3.5" y="8" width="15" height="12.5" rx="2.5"/></svg></div>
-            <h3>Tiendas en línea</h3>
-            <p>Catálogo, carrito y pagos con Nequi, PSE o tarjeta. Tú gestionas productos y pedidos sin depender de nadie.</p>
-            <ul class="tags"><li>Pasarelas de pago</li><li>Inventario</li></ul>
+
+        <!-- Tiendas en línea -->
+        <article class="svc svc-tint-b reveal">
+          <div class="ico" style="background:#DCEBFC; color:#2E6BF0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V6.5a4.5 4.5 0 0 1 9 0V8"/><rect x="3.5" y="8" width="15" height="12.5" rx="2.5"/></svg></div>
+          <h3>Tiendas en línea</h3>
+          <p>Catálogo, carrito y pagos con Nequi, PSE o tarjeta. Gestionas productos y pedidos sin depender de nadie.</p>
+
+          <div class="mock">
+            <div class="mock-store-top">
+              <span class="mock-store-brand">
+                <span class="mock-store-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16l-1.5 11H5.5Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg></span>
+                <span class="mock-store-name-block"><b>Nido de Lana</b><small>Crochet hecho a mano</small></span>
+              </span>
+              <span class="mock-cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16l-1.5 11H5.5Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg>Carrito<span class="n" id="mockCartCount">1</span></span>
+            </div>
+            <div class="mock-store-photo"><img src="assets/img/mock/crochet.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="mock-store-items" id="mockStoreItems">
+              <div class="mock-store-row" data-price="85000">
+                <span><span class="name">Bolso tejido en crochet</span><span class="detail">Hecho a mano · Crudo</span></span>
+                <span class="right"><span class="price">$85.000</span><button class="mock-add-dark" type="button" data-qty="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar · 1</span></button></span>
+              </div>
+              <div class="mock-store-row" data-price="58000">
+                <span><span class="name">Amigurumi conejo</span><span class="detail">Hecho a pedido</span></span>
+                <span class="right"><span class="price">$58.000</span><button class="mock-add-dark" type="button" data-qty="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar</span></button></span>
+              </div>
+              <div class="mock-store-row" data-price="42000">
+                <span><span class="name">Gorro en crochet</span><span class="detail">Rosa · Talla única</span></span>
+                <span class="right"><span class="price">$42.000</span><button class="mock-add-dark" type="button" data-qty="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar</span></button></span>
+              </div>
+            </div>
+            <div class="mock-pay">
+              <span class="mock-pay-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19"/></svg>Método de pago</span>
+              <div class="mock-pay-row" id="mockPayRow">
+                <button class="mock-pay-opt active" type="button" data-pay="Nequi" data-detail="Solicitud de pago al 300 ••• 4821">Nequi</button>
+                <button class="mock-pay-opt" type="button" data-pay="PSE" data-detail="Débito desde tu banco, sin tarjeta">PSE</button>
+                <button class="mock-pay-opt" type="button" data-pay="Tarjeta" data-detail="Visa •••• 4242 · vence 08/28">Tarjeta</button>
+              </div>
+              <p class="mock-pay-detail" id="mockPayDetail">Solicitud de pago al 300 ••• 4821</p>
+              <p class="mock-pay-total">Total<b id="mockPayTotal">$85.000</b></p>
+              <p class="mock-pay-cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Pagar con <span id="mockPayName">Nequi</span></p>
+            </div>
           </div>
-          <div class="svc-illus" style="background-image:url('assets/img/illustrations/tienda.webp')" aria-hidden="true"></div>
+          <ul class="tags"><li>Pasarelas de pago</li><li>Inventario</li></ul>
         </article>
-        <article class="svc wide photo">
-          <div class="svc-body">
-            <div class="ico ico-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><rect x="8.9" y="6.2" width="2.4" height="2.4" rx=".6"/><rect x="12.2" y="6.2" width="2.4" height="2.4" rx=".6"/><rect x="8.9" y="9.5" width="2.4" height="2.4" rx=".6"/><rect x="12.2" y="9.5" width="2.4" height="2.4" rx=".6"/><path d="M10.5 18.5h3"/></svg></div>
-            <h3>Aplicaciones móviles</h3>
-            <p>Apps para Android e iOS que tus clientes quieren abrir: reservas, pedidos, fidelización o gestión interna.</p>
-            <ul class="tags"><li>Android</li><li>iOS</li><li>Publicación en tiendas</li></ul>
+
+        <!-- Aplicaciones móviles -->
+        <article class="svc svc-tint-c reveal">
+          <div class="ico" style="background:var(--lav-soft); color:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
+          <h3>Aplicaciones móviles</h3>
+          <p>Apps para Android e iOS que tus clientes quieren abrir: reservas, pedidos o fidelización.</p>
+
+          <div class="mock-phone">
+            <div class="mock-phone-screen">
+              <div class="mock-phone-top">
+                <i></i>
+                <div class="mock-phone-head">
+                  <span class="mock-phone-hi"><small>Buenas tardes</small>Hola, Camila</span>
+                  <span class="mock-bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 16v-5a6 6 0 0 0-12 0v5l-2 3h16Z"/><path d="M9.5 19a2.5 2.5 0 0 0 5 0"/></svg></span>
+                </div>
+              </div>
+              <div class="mock-phone-photo">
+                <img src="assets/img/mock/salon.webp" alt="" loading="lazy" decoding="async">
+                <span class="mock-phone-photo-text"><b>Salón Aura</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z"/></svg>4,9 · Cra. 13 # 85-20</span></span>
+              </div>
+              <p class="mock-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar servicios</p>
+              <div class="mock-phone-body" id="mockPhoneBody">
+                <p class="mock-eyebrow">Próxima reserva</p>
+                <div class="mock-appt">
+                  <p class="mock-appt-row"><b>Corte y cepillado</b><span class="mock-pill-sm">Confirmada</span></p>
+                  <p class="mock-appt-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>Hoy · <span id="mockSlotLabel">4:30 p. m.</span> · con Laura</p>
+                  <p class="mock-appt-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/></svg>Salón Aura, Cra. 13 # 85-20</p>
+                  <p class="mock-eyebrow mock-eyebrow-sm">Cambiar horario</p>
+                  <div class="mock-slots" id="mockSlots">
+                    <button type="button" data-slot="3:00 p. m.">3:00 p. m.</button>
+                    <button type="button" data-slot="4:30 p. m." class="active">4:30 p. m.</button>
+                    <button type="button" data-slot="6:00 p. m.">6:00 p. m.</button>
+                  </div>
+                  <div class="mock-appt-actions">
+                    <button type="button" class="mock-confirm" id="mockConfirm"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Confirmar asistencia</span></button>
+                    <button type="button" class="mock-reprogram" id="mockReprogram">Reprogramar</button>
+                  </div>
+                </div>
+                <p class="mock-points">Tienes 240 puntos <b>Canjear</b></p>
+              </div>
+              <nav class="mock-tabbar" aria-label="Navegación de la app de ejemplo">
+                <button class="active" type="button" data-tab="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></svg>Inicio</button>
+                <button type="button" data-tab="citas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>Citas</button>
+                <button type="button" data-tab="pedidos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 7.5 12 3l8.5 4.5V17L12 21.5 3.5 17Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg>Pedidos</button>
+                <button type="button" data-tab="perfil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>Perfil</button>
+              </nav>
+            </div>
           </div>
-          <div class="svc-illus" style="background-image:url('assets/img/illustrations/apps.webp')" aria-hidden="true"></div>
+          <ul class="tags"><li>Android</li><li>iOS</li></ul>
         </article>
-        <article class="svc third photo">
-          <div class="svc-illus" style="background-image:url('assets/img/illustrations/software.webp')" aria-hidden="true"></div>
-          <div class="svc-body">
-            <div class="ico ico-soft"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="13.5" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></svg></div>
-            <h3>Software a la medida</h3>
-            <p>Sistemas de inventario, facturación, citas o CRM hechos exactamente para cómo trabaja tu empresa.</p>
-            <ul class="tags"><li>Inventario</li><li>Facturación</li><li>CRM</li></ul>
+
+        <!-- Software a la medida -->
+        <article class="svc svc-tint-d reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="13.5" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></svg></div>
+          <h3>Software a la medida</h3>
+          <p>Sistemas de inventario, facturación, citas o CRM hechos para cómo trabaja tu empresa.</p>
+
+          <div class="mock-dash">
+            <div class="mock-dash-side" id="mockDashSide">
+              <span class="active" data-section="Resumen · Negocio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>
+              <span data-section="Inventario · Negocio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 7.5 12 3l8.5 4.5V17L12 21.5 3.5 17Z"/></svg></span>
+              <span data-section="Citas · Negocio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M8 3v4M16 3v4"/></svg></span>
+              <span data-section="Pedidos · Negocio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1M9 10h6M9 14h6M9 18h3"/></svg></span>
+              <span data-section="Ajustes · Negocio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.2-1.6l2-1.6-2-3.4-2.3.9a7 7 0 0 0-2.8-1.6L13.3 2h-2.6l-.4 2.7a7 7 0 0 0-2.8 1.6l-2.3-.9-2 3.4 2 1.6A7 7 0 0 0 5 12c0 .5.1 1.1.2 1.6l-2 1.6 2 3.4 2.3-.9a7 7 0 0 0 2.8 1.6l.4 2.7h2.6l.4-2.7a7 7 0 0 0 2.8-1.6l2.3.9 2-3.4-2-1.6c.1-.5.2-1.1.2-1.6Z"/></svg></span>
+            </div>
+            <div class="mock-dash-main">
+              <p class="mock-dash-head"><b id="mockDashLabel">Resumen · Negocio</b><span class="mock-dash-trend"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 7-8"/><path d="M14 7h6v6"/></svg>+12% esta semana</span></p>
+              <div class="mock-kpis">
+                <div class="mock-kpi"><span>Ventas hoy</span><b>$1,28&nbsp;M</b></div>
+                <div class="mock-kpi"><span>Inventario</span><b>342&nbsp;uds.</b></div>
+                <div class="mock-kpi"><span>Citas hoy</span><b>18</b></div>
+              </div>
+              <div class="mock-chart">
+                <div class="mock-chart-bars" aria-hidden="true">
+                  <i style="height:42%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:66%"></i><i style="height:74%"></i><i class="now" style="height:92%"></i><i style="height:70%"></i>
+                </div>
+              </div>
+              <div class="mock-rows">
+                <p class="mock-row"><span><b>Distribuidora Andina</b><small>Pedido #1042</small></span><span class="mock-state" style="background:var(--sage-soft); color:#4E7263">Pagado</span></p>
+                <p class="mock-row"><span><b>Café del Parque</b><small>Pedido #1041</small></span><span class="mock-state" style="background:#FBF0DC; color:#9A6B2F">En preparación</span></p>
+              </div>
+            </div>
           </div>
+          <ul class="tags"><li>Inventario</li><li>Facturación</li><li>CRM</li></ul>
         </article>
-        <article class="svc third photo">
-          <div class="svc-illus" style="background-image:url('assets/img/illustrations/automatizacion.webp')" aria-hidden="true"></div>
-          <div class="svc-body">
-            <div class="ico ico-azure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.5 6.36"/><path d="M3 12a9 9 0 0 1 15.5-6.36"/><path d="M21 4v6h-6"/><path d="M3 20v-6h6"/></svg></div>
-            <h3>Automatización</h3>
-            <p>Conectamos tus herramientas para que las tareas repetitivas se hagan solas: formularios, correos, reportes y hojas de cálculo.</p>
-            <ul class="tags"><li>Flujos de trabajo</li><li>Integraciones</li></ul>
+
+        <!-- Automatización -->
+        <article class="svc svc-tint-e reveal">
+          <div class="ico" style="background:#DCEBFC; color:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.5 6.36"/><path d="M3 12a9 9 0 0 1 15.5-6.36"/><path d="M21 4v6h-6"/><path d="M3 20v-6h6"/></svg></div>
+          <h3>Automatización</h3>
+          <p>Lo repetitivo lo hace el sistema. Tú te dedicas a tu negocio.</p>
+
+          <div class="mock-flow" id="mockFlow">
+            <div class="mock-step on" data-step="0">
+              <span class="mock-step-ico" style="background:var(--tint); color:var(--cobalt)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
+              <span class="mock-step-text"><span class="mock-step-top"><b>Formulario recibido</b><span>9:41 a.&nbsp;m.</span></span><p>María pidió cotización de una tienda</p></span>
+              <span class="mock-step-check"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>
+            </div>
+            <div class="mock-step on" data-step="1">
+              <span class="mock-step-ico" style="background:var(--sage-soft); color:#4E7263"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4 8.4 8.4 0 0 1-4-1L3 20l1.2-5.4a8.4 8.4 0 1 1 16.8-3.1Z"/></svg></span>
+              <span class="mock-step-text"><span class="mock-step-top"><b>WhatsApp enviado</b><span>9:41 a.&nbsp;m.</span></span><p>«Recibimos tu solicitud, te escribimos hoy»</p></span>
+              <span class="mock-step-check"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>
+            </div>
+            <div class="mock-step on" data-step="2">
+              <span class="mock-step-ico" style="background:var(--lav-soft); color:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+              <span class="mock-step-text"><span class="mock-step-top"><b>Hoja de cálculo actualizada</b><span>9:42 a.&nbsp;m.</span></span><p>Fila 128 · Cotizaciones 2026</p></span>
+              <span class="mock-step-check"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>
+            </div>
+            <div class="mock-step on" data-step="3">
+              <span class="mock-step-ico" style="background:#FBF0DC; color:#9A6B2F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg></span>
+              <span class="mock-step-text"><span class="mock-step-top"><b>Reporte del día</b><span>6:00 p.&nbsp;m.</span></span><p>Resumen enviado a tu correo</p></span>
+              <span class="mock-step-check"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>
+            </div>
           </div>
+          <button class="mock-replay" id="mockReplay" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.5 6.36"/><path d="M3 12a9 9 0 0 1 15.5-6.36"/><path d="M21 4v6h-6"/><path d="M3 20v-6h6"/></svg><span id="mockReplayLabel">Repetir el flujo</span></button>
         </article>
-        <article class="svc third photo">
-          <div class="svc-illus" style="background-image:url('assets/img/illustrations/soporte.webp')" aria-hidden="true"></div>
-          <div class="svc-body">
-          <div class="ico ico-cobalt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13v-1.5a7.5 7.5 0 0 1 15 0V13"/><rect x="2.5" y="13" width="4" height="6.5" rx="2"/><rect x="17.5" y="13" width="4" height="6.5" rx="2"/></svg></div>
-          <h3>Soporte y mantenimiento</h3>
-          <p>Actualizaciones, copias de seguridad y cambios cuando los necesites. Tu sitio siempre en línea y seguro.</p>
-          <ul class="tags"><li>Actualizaciones</li><li>Copias de seguridad</li></ul>
+
+        <!-- Soporte -->
+        <article class="svc svc-dark reveal">
+          <div style="display:grid; grid-template-columns:1fr 1.25fr auto; gap:28px; align-items:center">
+            <div style="display:flex; gap:14px; align-items:flex-start">
+              <span class="ico" style="margin-top:2px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13v-1.5a7.5 7.5 0 0 1 15 0V13"/><rect x="2.5" y="13" width="4" height="6.5" rx="2"/><rect x="17.5" y="13" width="4" height="6.5" rx="2"/></svg></span>
+              <div>
+                <h3 style="margin-top:0">Soporte y mantenimiento</h3>
+                <p style="margin-top:6px">Después de publicar seguimos contigo: ajustes, mejoras y ayuda cuando la necesites.</p>
+              </div>
+            </div>
+            <div class="mock-status">
+              <div class="mock-status-item"><span class="mock-status-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 8 3.5v6c0 5-3.4 8-8 10.5-4.6-2.5-8-5.5-8-10.5v-6Z"/><path d="m9 12 2 2 4-4.5"/></svg><span class="mock-status-dot"></span></span><span class="mock-status-text"><span>Sitio en línea</span><b>99,9% este mes</b></span></div>
+              <div class="mock-status-item"><span class="mock-status-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 1-15.5 6.36"/><path d="M3 12a9 9 0 0 1 15.5-6.36"/><path d="M21 4v6h-6"/><path d="M3 20v-6h6"/></svg></span><span class="mock-status-text"><span>Última copia de seguridad</span><b>Hoy · 3:00&nbsp;a.&nbsp;m.</b></span></div>
+              <div class="mock-status-item"><span class="mock-status-ico"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span><span class="mock-status-text"><span>Actualización aplicada</span><b>Versión 2.4.1 · ayer</b></span></div>
+              <div class="mock-status-item"><span class="mock-status-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><span class="mock-status-text"><span>Tiempo de respuesta</span><b>38 min promedio</b></span></div>
+            </div>
+            <a href="#cotizador" class="btn" style="background:#fff; color:var(--navy); white-space:nowrap">Hablemos de tu proyecto</a>
           </div>
         </article>
       </div>
@@ -293,14 +380,13 @@
 
   <section class="block process" id="proceso">
     <div class="wrap">
-      <div class="head">
-        <h2>Cómo trabajamos</h2>
+      <div class="head reveal">
+        <h2>Imagina. Crea. <span class="serif-i grad-text">Conecta.</span></h2>
         <p>Un proceso claro, con fechas y entregas visibles. Siempre sabes en qué va tu proyecto.</p>
       </div>
       <div class="steps">
-        <div class="step">
-          <div class="blob-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.45 1 1.15 1 1.9V16h5v-.2c0-.75.4-1.45 1-1.9A6 6 0 0 0 12 3Z"/><path d="M12 1v1.4M4.6 4.6l1 1M19.4 4.6l-1 1"/></svg></div>
-          <div class="n" aria-hidden="true">1</div>
+        <div class="step reveal">
+          <p class="n">01</p><hr>
           <h3>Imagina</h3>
           <p>Nos sentamos a entender tu negocio, tus clientes y lo que quieres lograr. Salimos con un alcance claro y un precio cerrado.</p>
           <ul>
@@ -308,9 +394,8 @@
             <li><svg><use href="#i-check"/></svg>Propuesta con tiempos y valor total</li>
           </ul>
         </div>
-        <div class="step">
-          <div class="blob-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.6L16.4 4.4l3.6 3.6L8.6 19 4 20Z"/><path d="M14.4 6.4 18 10"/></svg></div>
-          <div class="n" aria-hidden="true">2</div>
+        <div class="step reveal" style="transition-delay:.08s">
+          <p class="n">02</p><hr>
           <h3>Crea</h3>
           <p>Diseñamos primero para que veas cómo se verá, y luego lo programamos. Revisas avances cada semana y pides ajustes sobre la marcha.</p>
           <ul>
@@ -318,9 +403,8 @@
             <li><svg><use href="#i-check"/></svg>Avances semanales que puedes probar</li>
           </ul>
         </div>
-        <div class="step">
-          <div class="blob-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="19" r="1.6"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><path d="M5.3 12.3a9.2 9.2 0 0 1 13.4 0"/></svg></div>
-          <div class="n" aria-hidden="true">3</div>
+        <div class="step reveal" style="transition-delay:.16s">
+          <p class="n">03</p><hr>
           <h3>Conecta</h3>
           <p>Publicamos, conectamos tus pagos, redes y dominio, y te enseñamos a usarlo. Tu negocio queda en línea y listo para recibir clientes.</p>
           <ul>
@@ -332,35 +416,105 @@
     </div>
   </section>
 
+  <section class="block portfolio" id="proyectos">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Proyectos reales, <span class="serif-i grad-text">en uso</span></h2>
+        <p>Tres productos construidos para necesidades distintas. Haz clic para ver cada uno funcionando.</p>
+      </div>
+
+      <div class="proj-tabs reveal" role="tablist" aria-label="Proyectos" id="projTabs">
+        <button class="proj-tab active" role="tab" aria-selected="true" data-project="hilos" type="button">Hilos Nata <span class="k">Tienda en línea</span></button>
+        <button class="proj-tab" role="tab" aria-selected="false" data-project="sigap" type="button">SIGAP <span class="k">Analítica pastoral</span></button>
+        <button class="proj-tab" role="tab" aria-selected="false" data-project="hebra" type="button">HEBRA <span class="k">Costeo para artesanas</span></button>
+      </div>
+
+      <div class="proj-frame reveal">
+        <div class="proj-frame-bar">
+          <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="proj-frame-url"><svg viewBox="0 0 24 24"><use href="#i-lock"/></svg><span id="projUrlLabel">hilosnata.com</span></span>
+        </div>
+        <div class="proj-panel active" data-project="hilos">
+          <a class="proj-shot" href="https://hilosnata.com/" target="_blank" rel="noopener">
+            <img src="assets/img/portfolio/hilos-nata.webp" alt="Sitio de Hilos Nata, tienda de crochet hecho a mano" width="900" height="560" loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="proj-panel" data-project="sigap">
+          <a class="proj-shot" href="https://sigap.com.co/" target="_blank" rel="noopener">
+            <img src="assets/img/portfolio/sigap.webp" alt="Sitio de SIGAP, sistema de gestión y analítica pastoral" width="900" height="560" loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="proj-panel" data-project="hebra">
+          <a class="proj-shot" href="https://hebrasoft.com/" target="_blank" rel="noopener">
+            <img src="assets/img/portfolio/hebra.webp" alt="Sitio de HEBRA, software de costeo y gestión de negocio" width="900" height="560" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
+
+      <div class="proj-info reveal">
+        <div class="proj-panel-content active" data-project="hilos">
+          <p class="proj-info-eyebrow">Hilos Nata · Tienda en línea</p>
+          <h3>Una tienda de crochet, simple de recorrer.</h3>
+        </div>
+        <div class="proj-panel-content" data-project="sigap">
+          <p class="proj-info-eyebrow">SIGAP · Analítica pastoral</p>
+          <h3>Datos pastorales claros, en cada nivel.</h3>
+        </div>
+        <div class="proj-panel-content" data-project="hebra">
+          <p class="proj-info-eyebrow">HEBRA · Costeo para artesanas</p>
+          <h3>El costo real de cada pieza, sin adivinar.</h3>
+        </div>
+
+        <div>
+          <div class="proj-panel-content active" data-project="hilos">
+            <p class="proj-info-desc">Diseño y desarrollo completo de la tienda: catálogo por colecciones, selección de color y talla, y pedidos coordinados por WhatsApp desde la confirmación hasta la entrega.</p>
+            <ul class="tags"><li>Catálogo por colecciones</li><li>Color y talla por pieza</li><li>Pedidos por WhatsApp</li></ul>
+            <a class="proj-link" href="https://hilosnata.com/" target="_blank" rel="noopener">Ver el sitio <svg viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+          <div class="proj-panel-content" data-project="sigap">
+            <p class="proj-info-desc">Software a la medida y multi-tenant: cada iglesia mide su propia congregación, con lecturas distintas para el nivel local, distrital y nacional — mismos datos, con el detalle que necesita cada rol.</p>
+            <ul class="tags"><li>Niveles local, distrital y nacional</li><li>Multi-tenant</li><li>Analítica para decidir con datos</li></ul>
+            <a class="proj-link" href="https://sigap.com.co/" target="_blank" rel="noopener">Ver el sitio <svg viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+          <div class="proj-panel-content" data-project="hebra">
+            <p class="proj-info-desc">Software a la medida para negocios de producción: conecta insumos, recetario, pedidos y finanzas en un solo lugar, para que cada precio salga del costo real por pieza y no de una estimación a ojo.</p>
+            <ul class="tags"><li>Costeo de insumos y recetario</li><li>Pedidos y finanzas ordenados</li><li>Precio sugerido por pieza</li></ul>
+            <a class="proj-link" href="https://hebrasoft.com/" target="_blank" rel="noopener">Ver el sitio <svg viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="block why" id="por-que">
     <div class="wrap">
-      <div class="head">
-        <h2>Un equipo especializado, con estándares profesionales</h2>
-        <p>Cada proyecto pasa por diseño, desarrollo y revisión antes de llegar a ti. Trabajamos con procesos claros y comunicación directa, sin intermediarios que no entienden de tecnología.</p>
+      <div class="head reveal">
+        <h2>Trabajar con nosotros es <span class="serif-i grad-text">así de claro</span></h2>
+        <p>Cada proyecto pasa por diseño, desarrollo y revisión antes de llegar a ti.</p>
       </div>
-      <div class="why-grid">
-        <div class="why-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+      <div class="why-list">
+        <div class="why-row reveal">
+          <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
           <h3>Contacto técnico directo</h3>
           <p>Tu proyecto lo acompaña gente que entiende de tecnología, no un comercial que solo toma el pedido. Las decisiones se explican en tu idioma, con criterio técnico real.</p>
         </div>
-        <div class="why-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5c-.8-1.5-2.7-2.5-5-2.5-2.8 0-5 1.4-5 3.6 0 5 10 2.4 10 7.8 0 2.2-2.2 3.6-5 3.6-2.5 0-4.4-1-5.2-2.6"/></svg>
+        <div class="why-row reveal" style="transition-delay:.06s">
+          <span class="why-ico" style="background:var(--lav-soft); color:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5c-.8-1.5-2.7-2.5-5-2.5-2.8 0-5 1.4-5 3.6 0 5 10 2.4 10 7.8 0 2.2-2.2 3.6-5 3.6-2.5 0-4.4-1-5.2-2.6"/></svg></span>
           <h3>Precio claro desde el inicio</h3>
           <p>Sabes cuánto pagas y qué recibes antes de empezar. Sin cobros sorpresa a mitad de camino.</p>
         </div>
-        <div class="why-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0"/></svg>
+        <div class="why-row reveal" style="transition-delay:.12s">
+          <span class="why-ico" style="background:#DCEBFC; color:#2E6BF0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0"/></svg></span>
           <h3>Tu proyecto es tuyo</h3>
           <p>Te entregamos el código, los accesos y el dominio a tu nombre. Nunca quedas amarrado.</p>
         </div>
-        <div class="why-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+        <div class="why-row reveal" style="transition-delay:.18s">
+          <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
           <h3>Pensado primero para el celular</h3>
           <p>La mayoría de tus clientes te visitará desde el teléfono. Diseñamos para esa pantalla desde el primer día.</p>
         </div>
       </div>
-      <div class="stack" aria-label="Tecnologías que usamos">
+      <div class="stack reveal" aria-label="Tecnologías que usamos">
         <span class="tech"><span class="tech-ico tech-cobalt">TS</span>TypeScript</span>
         <span class="tech"><span class="tech-ico tech-azure">JS</span>JavaScript</span>
         <span class="tech"><span class="tech-ico tech-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/></svg></span>React</span>
@@ -378,78 +532,31 @@
     </div>
   </section>
 
-  <section class="block portfolio" id="portafolio">
-    <div class="wrap">
-      <div class="head">
-        <h2>Así se ve un proyecto con nosotros</h2>
-        <p>Estos son proyectos reales que diseñamos y desarrollamos de principio a fin. Haz clic en cualquiera para verlo funcionando.</p>
-      </div>
-      <div class="cases">
-        <article class="case">
-          <a class="case-shot" href="https://hilosnata.com/" target="_blank" rel="noopener">
-            <img src="assets/img/portfolio/hilos-nata.webp" alt="Sitio de Hilos Nata, tienda de crochet hecho a mano" width="900" height="560" loading="lazy" decoding="async">
-          </a>
-          <div class="case-body">
-            <span class="case-tag">Proyecto real</span>
-            <h3>Hilos Nata — crochet hecho a mano</h3>
-            <p>Diseño y desarrollo completo de la tienda: catálogo por colecciones, selección de color y talla, y pedidos coordinados por WhatsApp desde la confirmación hasta la entrega.</p>
-            <ul class="tags"><li>Tienda en línea</li><li>Diseño a medida</li><li>WhatsApp</li></ul>
-            <a class="case-link" href="https://hilosnata.com/" target="_blank" rel="noopener">Ver el sitio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </div>
-        </article>
-        <article class="case">
-          <a class="case-shot" href="https://sigap.com.co/" target="_blank" rel="noopener">
-            <img src="assets/img/portfolio/sigap.webp" alt="Sitio de SIGAP, sistema de gestión y analítica pastoral" width="900" height="560" loading="lazy" decoding="async">
-          </a>
-          <div class="case-body">
-            <span class="case-tag">Proyecto real</span>
-            <h3>SIGAP — analítica para gestión pastoral</h3>
-            <p>Software a la medida y multi-tenant: cada iglesia mide su propia congregación, con lecturas distintas para el nivel local, distrital y nacional — mismos datos, con el detalle que necesita cada rol.</p>
-            <ul class="tags"><li>Software a medida</li><li>Multi-tenant</li><li>Analítica</li></ul>
-            <a class="case-link" href="https://sigap.com.co/" target="_blank" rel="noopener">Ver el sitio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </div>
-        </article>
-        <article class="case">
-          <a class="case-shot" href="https://hebrasoft.com/" target="_blank" rel="noopener">
-            <img src="assets/img/portfolio/hebra.webp" alt="Sitio de HEBRA, software de costeo y gestión de negocio" width="900" height="560" loading="lazy" decoding="async">
-          </a>
-          <div class="case-body">
-            <span class="case-tag">Proyecto real</span>
-            <h3>HEBRA — costeo y gestión de negocio</h3>
-            <p>Software a la medida para negocios de producción: conecta insumos, recetario, pedidos y finanzas en un solo lugar, para que cada precio salga del costo real por pieza — materiales, mano de obra y desgaste — y no de una estimación a ojo.</p>
-            <ul class="tags"><li>Software a medida</li><li>Costeo</li><li>Finanzas</li></ul>
-            <a class="case-link" href="https://hebrasoft.com/" target="_blank" rel="noopener">Ver el sitio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="block" id="preguntas">
     <div class="wrap faq-grid">
-      <div class="head">
-        <h2>Preguntas frecuentes</h2>
+      <div class="head reveal">
+        <h2>Preguntas <span class="serif-i grad-text">frecuentes</span></h2>
         <p>Si tu duda no está aquí, escríbenos. Preferimos una pregunta de más que un malentendido.</p>
       </div>
-      <div>
-        <details>
-          <summary>¿Cuánto cuesta una página web?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+      <div class="faq-list reveal">
+        <details open>
+          <summary>¿Cuánto cuesta una página web?<span class="pm"><svg><use href="#i-chevron"/></svg></span></summary>
           <p>Depende de lo que necesites: una landing page no cuesta lo mismo que una tienda con pagos. Después de una conversación corta te enviamos una propuesta con el valor total, sin letra pequeña. También puedes pedirnos el catálogo por WhatsApp.</p>
         </details>
         <details>
-          <summary>¿Cuánto tiempo tarda mi proyecto?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <summary>¿Cuánto tiempo tarda mi proyecto?<span class="pm"><svg><use href="#i-chevron"/></svg></span></summary>
           <p>Una página informativa suele estar lista en pocas semanas. Tiendas, apps y sistemas a medida toman más. En la propuesta verás un cronograma con fechas de entrega para cada etapa.</p>
         </details>
         <details>
-          <summary>No sé nada de tecnología. ¿Igual puedo trabajar con ustedes?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <summary>No sé nada de tecnología. ¿Igual puedo trabajar con ustedes?<span class="pm"><svg><use href="#i-chevron"/></svg></span></summary>
           <p>Claro. Tú conoces tu negocio y nosotros la tecnología. Te explicamos todo en palabras sencillas y al final te enseñamos a manejar lo que construimos.</p>
         </details>
         <details>
-          <summary>¿Qué pasa después de publicar?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <summary>¿Qué pasa después de publicar?<span class="pm"><svg><use href="#i-chevron"/></svg></span></summary>
           <p>Seguimos contigo. Incluimos un periodo de acompañamiento para resolver dudas y corregir detalles, y ofrecemos planes de mantenimiento si quieres que nos encarguemos de todo.</p>
         </details>
         <details>
-          <summary>¿Trabajan con clientes fuera de mi ciudad?<span class="pm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <summary>¿Trabajan con clientes fuera de mi ciudad?<span class="pm"><svg><use href="#i-chevron"/></svg></span></summary>
           <p>Sí. Trabajamos de forma remota con clientes de todo el país y del exterior, con reuniones por videollamada y comunicación directa por WhatsApp.</p>
         </details>
       </div>
@@ -457,51 +564,92 @@
   </section>
 
   <section class="contact" id="contacto">
-    <div class="wrap">
-      <div class="cta">
-        <svg class="cta-illustration" viewBox="0 0 200 200" fill="currentColor" aria-hidden="true">
-          <circle cx="100" cy="58" r="22"/>
-          <path d="M60 168c0-38 18-60 40-60s40 22 40 60Z"/>
-          <rect x="45" y="160" width="110" height="10" rx="5"/>
-          <path d="M82 150h36l6 10H76Z"/>
-          <rect x="84" y="122" width="32" height="30" rx="3" transform="rotate(-4 100 137)"/>
-        </svg>
-        <div>
-          <h2>¿Tienes una idea? Hablemos hoy.</h2>
-          <p class="sub">Cuéntanos qué quieres lograr y te respondemos con una propuesta clara. La primera conversación no tiene costo.</p>
-          <div class="channels">
-            <a href="https://wa.me/573005772967?text=Hola%20Jormelia%20Soft%2C%20quiero%20ver%20el%20cat%C3%A1logo%20de%20servicios" target="_blank" rel="noopener">
-              <span class="i"><svg><use href="#i-wa"/></svg></span>
-              <span>300 577 2967<small>Pide el catálogo por WhatsApp</small></span>
-            </a>
-            <a href="https://www.instagram.com/jormelia_soft" target="_blank" rel="noopener">
-              <span class="i"><svg><use href="#i-ig"/></svg></span>
-              <span>@jormelia_soft<small>Mira nuestro trabajo en Instagram</small></span>
-            </a>
-            <a href="mailto:hola@jormeliasoft.com">
-              <span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
-              <span>hola@jormeliasoft.com<small>Escríbenos por correo</small></span>
-            </a>
-          </div>
+    <div class="wrap contact-grid">
+      <div class="contact-intro reveal">
+        <h2>¿Tienes una idea? <span class="serif-i grad-text">Hablemos hoy.</span></h2>
+        <p class="sub">Cuéntanos qué quieres construir y te respondemos con los próximos pasos, sin compromiso.</p>
+
+        <div class="channels">
+          <a class="channel-card" href="https://wa.me/573005772967?text=Hola%20Jormelia%20Soft%2C%20quiero%20ver%20el%20cat%C3%A1logo%20de%20servicios" target="_blank" rel="noopener">
+            <span class="channel-ico tint-sage"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span>
+            <span class="channel-text">
+              <small>WhatsApp</small>
+              <b>300 577 2967</b>
+              <small class="note">El canal más rápido para empezar</small>
+            </span>
+            <svg class="channel-arrow" viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg>
+          </a>
+          <a class="channel-card" href="https://www.instagram.com/jormelia_soft" target="_blank" rel="noopener">
+            <span class="channel-ico tint-lav"><svg viewBox="0 0 24 24"><use href="#i-ig"/></svg></span>
+            <span class="channel-text">
+              <small>Instagram</small>
+              <b>@jormelia_soft</b>
+              <small class="note">Proyectos y novedades del estudio</small>
+            </span>
+            <svg class="channel-arrow" viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg>
+          </a>
+          <a class="channel-card" href="mailto:hola@jormeliasoft.com">
+            <span class="channel-ico tint-blue"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></span>
+            <span class="channel-text">
+              <small>Correo</small>
+              <b>hola@jormeliasoft.com</b>
+              <small class="note">Para propuestas y cotizaciones</small>
+            </span>
+            <svg class="channel-arrow" viewBox="0 0 24 24"><use href="#i-arrow-up-right"/></svg>
+          </a>
         </div>
-        <form id="form" novalidate>
-          <h3>Cotiza tu proyecto</h3>
+
+        <ul class="guarantees">
+          <li><span class="check-dot"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>Primera conversación sin costo</li>
+          <li><span class="check-dot"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>Propuesta clara, sin compromiso</li>
+          <li><span class="check-dot"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>Respuesta en menos de 24 horas hábiles</li>
+        </ul>
+      </div>
+
+      <form id="form" class="quote-form reveal" novalidate>
+        <div class="qf-head">
+          <div>
+            <h3>Cotiza tu proyecto</h3>
+            <p class="qf-sub">Te toma menos de un minuto.</p>
+          </div>
+          <span class="qf-time"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg>&lt; 1 min</span>
+        </div>
+
+        <div class="qf-row2">
           <label>Tu nombre<input id="fNombre" autocomplete="name" placeholder="Ej. Laura Gómez"></label>
           <label>Tu correo <span class="opt">(opcional)</span><input id="fCorreo" type="email" autocomplete="email" placeholder="Ej. laura@negocio.com"></label>
-          <label>¿Qué necesitas?
-            <select id="fServicio">
-              <option>Página web</option><option>Tienda en línea</option><option>Aplicación móvil</option>
-              <option>Software a la medida</option><option>Automatización</option><option>Soporte y mantenimiento</option><option>Aún no lo sé</option>
-            </select>
-          </label>
-          <label>Cuéntanos un poco<textarea id="fMsg" placeholder="Ej. Tengo una panadería y quiero recibir pedidos en línea."></textarea></label>
-          <p class="err" id="fErr" role="alert"></p>
-          <p class="ok-msg" id="fOk" role="status"></p>
-          <button class="btn" type="submit" id="fSendWa"><svg><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
-          <button class="btn btn-secondary" type="button" id="fSendMail">Enviar por correo</button>
-          <p class="fine">WhatsApp abre el chat con tu mensaje listo. El correo llega directo a nuestro equipo — ideal si escribes desde fuera de Colombia.</p>
-        </form>
-      </div>
+        </div>
+
+        <p class="qf-label">¿Qué necesitas?</p>
+        <div class="qf-pills" id="fServicioPills" role="group" aria-label="¿Qué necesitas?">
+          <button type="button" class="pill active" aria-pressed="true" data-value="Página web">Página web</button>
+          <button type="button" class="pill" aria-pressed="false" data-value="Tienda en línea">Tienda en línea</button>
+          <button type="button" class="pill" aria-pressed="false" data-value="Aplicación móvil">Aplicación móvil</button>
+          <button type="button" class="pill" aria-pressed="false" data-value="Software a la medida">Software a la medida</button>
+          <button type="button" class="pill" aria-pressed="false" data-value="Automatización">Automatización</button>
+          <button type="button" class="pill" aria-pressed="false" data-value="Soporte y mantenimiento">Soporte y mantenimiento</button>
+          <button type="button" class="pill" aria-pressed="false" data-value="Aún no lo sé">Aún no lo sé</button>
+        </div>
+        <input type="hidden" id="fServicio" value="Página web">
+
+        <div class="qf-msg-head"><label for="fMsg">Cuéntanos un poco</label><span class="qf-count" id="fMsgCount">0/600</span></div>
+        <textarea id="fMsg" maxlength="600" placeholder="Ej. Tengo una panadería y quiero recibir pedidos en línea."></textarea>
+
+        <div class="qf-preview">
+          <p class="qf-preview-label"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>Vista previa de tu mensaje</p>
+          <div class="qf-bubble">
+            <p id="fPreviewText">Hola Jormelia Soft, soy… Me interesa: Página web.</p>
+            <span class="qf-bubble-time">Ahora <svg viewBox="0 0 24 24"><use href="#i-check"/></svg><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>
+          </div>
+        </div>
+
+        <p class="err" id="fErr" role="alert"></p>
+        <p class="ok-msg" id="fOk" role="status"></p>
+
+        <button class="btn" type="submit" id="fSendWa"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+        <button class="btn btn-secondary" type="button" id="fSendMail"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg><span class="btn-label">Enviar por correo</span></button>
+        <p class="fine"><svg viewBox="0 0 24 24"><use href="#i-lock"/></svg>Sin spam. Tus datos solo se usan para responderte.</p>
+      </form>
     </div>
   </section>
 </main>
@@ -518,7 +666,7 @@
     </div>
     <div>
       <h4>Empresa</h4>
-      <ul><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#por-que">Por qué nosotros</a></li><li><a href="#portafolio">Portafolio</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li></ul>
+      <ul><li><a href="#proceso">Proceso</a></li><li><a href="#por-que">Por qué nosotros</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li></ul>
     </div>
     <div>
       <h4>Contacto</h4>
@@ -555,6 +703,6 @@
   </div>
 </div>
 
-<script src="js/main.js?v=5"></script>
+<script src="js/main.js?v=8"></script>
 </body>
 </html>

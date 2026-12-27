@@ -1,0 +1,104 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "createdAt": "2026-12-27T04:11:05.778Z",
+        "reason": "Cliente eligio explicitamente esta tipografia (junto con Manrope) al aprobar el mockup de rediseno 'pade jor' - no es un default de IA"
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "http://localhost:8080/*"
+        ],
+        "createdAt": "2026-12-27T04:12:14.804Z",
+        "reason": "Firma tipografica del mockup aprobado por el cliente (titulos en italica serif sobre Manrope)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "http://localhost:8080/*"
+        ],
+        "createdAt": "2026-12-27T04:12:43.100Z",
+        "reason": "Palabras en gradiente (.grad-text) son la firma visual del mockup aprobado, reproducida a proposito"
+      },
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "http://localhost:8080/*"
+        ],
+        "createdAt": "2026-12-27T04:12:43.370Z",
+        "reason": "Patron icono-sobre-titulo de las 5 tarjetas de #servicios copia a proposito el layout bento del mockup aprobado"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "http://localhost:8080/*"
+        ],
+        "createdAt": "2026-12-27T04:12:43.616Z",
+        "reason": "El 'navegador' .mock dentro de cada tarjeta .svc reproduce a proposito el patron de mini-mockup-dentro-de-tarjeta del diseno aprobado"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "http://localhost:8080/*"
+        ],
+        "createdAt": "2026-12-27T04:12:43.852Z",
+        "reason": "Glifos de 2 letras en .tech-ico son decorativos y redundantes: el nombre completo de cada tecnologia ya aparece en texto normal justo al lado"
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T04:12:57.930Z",
+        "reason": "Firma tipografica del mockup aprobado por el cliente (titulos en italica serif sobre Manrope)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T04:12:58.159Z",
+        "reason": "Palabras en gradiente (.grad-text) son la firma visual del mockup aprobado, reproducida a proposito"
+      },
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T04:12:58.400Z",
+        "reason": "Patron icono-sobre-titulo de las 5 tarjetas de #servicios copia a proposito el layout bento del mockup aprobado"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T04:12:58.671Z",
+        "reason": "El 'navegador' .mock dentro de cada tarjeta .svc reproduce a proposito el patron de mini-mockup-dentro-de-tarjeta del diseno aprobado"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T04:12:58.911Z",
+        "reason": "Glifos de 2 letras en .tech-ico son decorativos y redundantes: el nombre completo de cada tecnologia ya aparece en texto normal justo al lado"
+      }
+    ]
+  }
+}
