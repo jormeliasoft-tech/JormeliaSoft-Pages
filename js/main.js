@@ -29,7 +29,7 @@ document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
 (function(){
   var tabs=document.getElementById('projTabs');
   if(!tabs) return;
-  var urls={ hilos:'hilosnata.com', sigap:'sigap.com.co', hebra:'hebrasoft.com' };
+  var urls={ hilos:'hilosnata.com', sigap:'sigap.com.co', hebra:'hebrasoft.com', trive:'trivesoft.com' };
   var urlLabel=document.getElementById('projUrlLabel');
 
   function select(id){
